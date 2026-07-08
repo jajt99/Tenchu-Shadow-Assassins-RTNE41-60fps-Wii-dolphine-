@@ -1,8 +1,5 @@
-# Tenchu-Shadow-Assassins-RTNE41-60fps-Wii-dolphine-
-60 FPS Gecko code for Tenchu: Shadow Assassins Wii USA RTNE41
 # Tenchu: Shadow Assassins RTNE41 60 FPS Gecko Code
-
-60 FPS Gecko code for **Tenchu: Shadow Assassins** on Nintendo Wii Using Dolphin Emulator.
+60 FPS Gecko code for Tenchu: Shadow Assassins Wii USA RTNE41 on Nintendo Wii Using Dolphin Emulator
 
 ## Game Info
 
