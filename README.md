@@ -1,5 +1,6 @@
 # Tenchu: Shadow Assassins RTNE41 60 FPS Gecko Code
-60 FPS Gecko code for Tenchu: Shadow Assassins Wii USA RTNE41 on Nintendo Wii Using Dolphin Emulator
+
+60 FPS Gecko code for **Tenchu: Shadow Assassins** Wii USA `RTNE41`, made for Dolphin Emulator.
 
 ## Game Info
 
@@ -8,17 +9,19 @@
 | Game | Tenchu: Shadow Assassins |
 | Platform | Nintendo Wii |
 | Region | USA / NTSC-U |
+| Game ID | RTNE41 |
+| Title ID | 0001000052544E45 |
 
 ## Code
 
 ```ini
-60 FPS [RTNE41] :
+$60 FPS + Normal Speed [RTNE41]
 0402DA98 38000000
 0402D5BC 3800003C
 0402D5D0 3800003C
 0402D5FC 3800003C
 04832950 0000003C
-
+```
 
 ## How to Use
 
@@ -44,31 +47,32 @@ Fill it in like this:
 Name: 60 FPS + Normal Speed
 Creator: Leave empty / ignore
 Notes: Leave empty / ignore
+```
 
 Paste this into the code box:
 
-ini
-
+```ini
 0402DA98 38000000
 0402D5BC 3800003C
 0402D5D0 3800003C
 0402D5FC 3800003C
 04832950 0000003C
+```
 
 Then:
 
-    Click Save.
-    Make sure the code is checked/enabled.
-    Start the game.
+1. Click **Save**.
+2. Make sure the code is **checked/enabled**.
+3. Start the game.
 
-Important
+## Important
 
 This code is for the USA version only:
 
-txt
-
+```txt
 Tenchu: Shadow Assassins
 Game ID: RTNE41
 Region: USA / NTSC-U
+```
 
 It may not work on PAL or Japanese versions.
