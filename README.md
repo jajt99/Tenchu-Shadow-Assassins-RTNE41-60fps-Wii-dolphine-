@@ -10,7 +10,6 @@
 | Platform | Nintendo Wii |
 | Region | USA / NTSC-U |
 | Game ID | RTNE41 |
-| Title ID | 0001000052544E45 |
 
 ## Code
 
@@ -44,7 +43,7 @@ Then add the Gecko code:
 Fill it in like this:
 
 ```txt
-Name: 60 FPS + Normal Speed
+Name: 60 FPS
 Creator: Leave empty / ignore
 Notes: Leave empty / ignore
 ```
